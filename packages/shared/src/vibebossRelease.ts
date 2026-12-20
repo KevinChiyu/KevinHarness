@@ -1,5 +1,5 @@
 /** VibeBoss: GitHub repository whose Releases feed desktop auto-updates and release notes. */
-export const VIBEBOSS_RELEASE_REPOSITORY = "AKin-lvyifang/vibeboss";
+export const VIBEBOSS_RELEASE_REPOSITORY = "KevinChiyu/KevinHarness";
 export const VIBEBOSS_BASE_NAME = "KevinHarness";
 export const VIBEBOSS_REPOSITORY_URL = `https://github.com/${VIBEBOSS_RELEASE_REPOSITORY}`;
 export const VIBEBOSS_RELEASES_URL = `${VIBEBOSS_REPOSITORY_URL}/releases`;
