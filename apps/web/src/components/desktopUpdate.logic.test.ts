@@ -109,10 +109,10 @@ describe("desktop update UI helpers", () => {
     "falls back to VibeBoss for an invalid configured repository: %s",
     (repository) => {
       expect(getDesktopUpdateReleaseHistoryUrl(repository)).toBe(
-        "https://github.com/AKin-lvyifang/vibeboss/releases",
+        "https://github.com/KevinChiyu/KevinHarness/releases",
       );
       expect(getDesktopUpdateReleaseUrl("1.2.3", repository)).toBe(
-        "https://github.com/AKin-lvyifang/vibeboss/releases/tag/v1.2.3",
+        "https://github.com/KevinChiyu/KevinHarness/releases/tag/v1.2.3",
       );
     },
   );
