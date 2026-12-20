@@ -15,7 +15,6 @@ import {
   DialogFooter,
 } from "../ui/dialog";
 import { ChatGptUsageButton } from "./ChatGptUsageButton";
-import { useOnboardingStore } from "../vibeboss/VibeBossOnboardingStore";
 
 const STORAGE_KEY = "t3:chatgpt-sharing-welcome:v1";
 function readAcknowledgedProfiles(): string[] {
@@ -33,8 +32,6 @@ export function ChatGptWelcomeCoordinator() {
   const presentations = useAtomValue(environmentPresentations.presentationsAtom);
   const providersByEnvironment = useAtomValue(providersByEnvironmentIgnoringCheckedAtAtom);
   const [acknowledged, setAcknowledged] = useState(readAcknowledgedProfiles);
-  // Waits behind the quick-start comic instead of stacking a second dialog on it.
-  const onboardingOpen = useOnboardingStore((state) => state.open);
   const profiles = [...presentations].flatMap(([environmentId, presentation]) =>
     presentation.connection.phase !== "connected"
       ? []
@@ -61,7 +58,7 @@ export function ChatGptWelcomeCoordinator() {
   };
   return (
     <Dialog
-      open={next !== undefined && !onboardingOpen}
+      open={next !== undefined}
       onOpenChange={(open) => {
         if (!open) dismiss();
       }}
@@ -74,8 +71,8 @@ export function ChatGptWelcomeCoordinator() {
           </DialogTitle>
           <DialogDescription>
             <T>
-              Eligible usage in VibeBoss uses your ChatGPT plan. Manage your shared usage and any
-              credit settings in ChatGPT.
+              Eligible usage in KevinHarness uses your ChatGPT plan. Manage your shared usage and
+              any credit settings in ChatGPT.
             </T>
           </DialogDescription>
           <p className="text-xs text-muted-foreground">

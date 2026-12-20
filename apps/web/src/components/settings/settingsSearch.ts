@@ -980,18 +980,6 @@ const SETTINGS_SEARCH_ITEMS = [
     searchTerms: [msg("notification sound alert completion input approval desktop")],
   },
   {
-    id: "onboarding-guide",
-    title: msg("Onboarding guide"),
-    to: "/settings/general",
-    searchTerms: [msg("quick start tour comic replay first run getting started help")],
-  },
-  {
-    id: "sample-project",
-    title: msg("Sample project"),
-    to: "/settings/general",
-    searchTerms: [msg("onboarding demo example threads sidebar show hide")],
-  },
-  {
     id: "in-app-notifications",
     title: msg("In-app notifications"),
     to: "/settings/general",
@@ -1290,11 +1278,16 @@ const SETTINGS_SEARCH_ITEMS = [
   },
   {
     id: "vibeboss-account",
-    title: msg("VibeBoss account"),
+    title: msg("KevinHarness account"),
     to: "/settings/access",
     desktopOnly: true,
     primaryEnvironmentOnly: true,
-    searchTerms: [msg("Sign in to VibeBoss"), msg("Start trial"), msg("Subscribe"), msg("Renew")],
+    searchTerms: [
+      msg("Sign in to KevinHarness"),
+      msg("Start trial"),
+      msg("Subscribe"),
+      msg("Renew"),
+    ],
   },
   {
     id: "mobile-access",
@@ -1306,7 +1299,7 @@ const SETTINGS_SEARCH_ITEMS = [
   },
   {
     id: "mobile-app",
-    title: msg("VibeBoss mobile app"),
+    title: msg("KevinHarness mobile app"),
     to: "/settings/access",
     desktopOnly: true,
     primaryEnvironmentOnly: true,
@@ -1606,7 +1599,7 @@ const SETTINGS_SEARCH_ITEMS = [
   },
   {
     id: "pull-request-links-open-in-app",
-    title: msg("Open pull requests in VibeBoss"),
+    title: msg("Open pull requests in KevinHarness"),
     to: "/settings/diffs",
     searchTerms: [
       `pr commit links ${SOURCE_CONTROL_HOST_LABELS} browser external click default pull request view panel`,

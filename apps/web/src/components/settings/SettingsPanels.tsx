@@ -129,7 +129,6 @@ import {
   SettingsSection,
 } from "./settingsLayout";
 import { useSearchableSetting } from "./settingsSearch";
-import { VibeBossOnboardingSettingsSection } from "./VibeBossOnboardingSettings";
 import { nativeLanguageName, SYSTEM_LANGUAGE } from "@t3tools/client-runtime/locales";
 import { SUPPORTED_LOCALES } from "../../i18n/locales";
 import { BackgroundActivitySettingsRow } from "./BackgroundActivitySettings";
@@ -878,7 +877,6 @@ export function GeneralSettingsPanel() {
 
   return (
     <SettingsPageContainer>
-      <VibeBossOnboardingSettingsSection />
       <SettingsSection id="notifications" title={gt`Notifications`}>
         <NotificationSettings />
         <SettingsRow
@@ -2663,7 +2661,7 @@ export function AboutSettingsPanel() {
             {...setting("privacy-policy")}
             description={
               telemetryOff === undefined
-                ? gt`How we handle your data, including the pseudonymous product usage data VibeBoss collects.`
+                ? gt`How we handle your data, including the pseudonymous product usage data KevinHarness collects.`
                 : gt`How we handle your data. ${{ telemetryOff }}`
             }
             control={
@@ -2679,7 +2677,7 @@ export function AboutSettingsPanel() {
         ) : null}
         <SettingsRow
           {...setting("open-source-licenses")}
-          description={gt`Notices for dependencies, assets, and optional tools used by VibeBoss.`}
+          description={gt`Notices for dependencies, assets, and optional tools used by KevinHarness.`}
           control={
             <Button
               render={<Link to="/settings/open-source-licenses" />}
